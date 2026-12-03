@@ -14,7 +14,7 @@ I study how gene regulation shapes intestinal epithelial function and mucosal im
 
 ## Current Research
 
-My doctoral research focuses on hnRNP I (PTBP1), an RNA-binding protein involved in RNA processing. Using a mouse model of epithelial hnRNP I loss, I examine changes in antimicrobial defense, epithelial specialization, and mucosal immune organization through transcriptomic analyses, molecular assays, and quantitative imaging.
+My doctoral research focuses on PTBP1 (hnRNP I), an RNA-binding protein involved in RNA processing. Using a mouse model of epithelial PTBP1 loss, I examine changes in antimicrobial defense, epithelial specialization, and mucosal immune organization through transcriptomic analyses, molecular assays, and quantitative imaging.
 
 ## Research Snapshot
 
